@@ -12,7 +12,7 @@
 
 | 순서 | 바로 다운로드 | 할 일 |
 | --- | --- | --- |
-| ① 원본 받기 | [공식 개방 패치 · 1.12 GB](https://s3-ap-northeast-1.amazonaws.com/diesirae/dies_irae_r18_patch.zip) | 18세 이상용입니다. **이 ZIP은 풀지 마세요.** |
+| ① 원본 받기 | [공식 개방 패치 · 1.12 GB](https://s3-ap-northeast-1.amazonaws.com/diesirae/dies_irae_r18_patch.zip) | 무검열 버전을 개방합니다 |
 | ② 개방 패치 적용 | [AEF 한국어 호환 도구 R2 · 8.3 KB](https://github.com/sirecoymarsh/dies-irae-dx-korean-patch/releases/download/steam-2026.12.28-r2/Dies_irae_Steam_AEF_Unlock_KR_20261228_R2.zip) | 도구를 게임 폴더에 풀고 `AEF_R2` 안에 ①의 ZIP을 넣으세요. `1_개방_패치_설치.cmd`를 실행한 뒤 `2_개방_패치_검증.cmd`로 확인하세요. |
 | ③ 한글패치 설치 | [기본 한글패치 R2 · 946 MB](https://github.com/sirecoymarsh/dies-irae-dx-korean-patch/releases/download/steam-2026.12.28-r2/Dies_irae_Steam_AA_AEF_KR_20261228_R2.zip) | ZIP 안의 파일과 `data` 폴더를 `malie.exe` 옆에 덮어쓰세요. 시작 언어는 **English**를 고르세요. |
 | ④ 선택 사항 | [판테온 전일담 추출기 R2 · 25.9 MB](https://github.com/sirecoymarsh/dies-irae-dx-korean-patch/releases/download/steam-2026.12.28-r2/Dies_irae_Steam_Pantheon_Extractor_KR_20261228_R2.zip) | ③을 마친 뒤 본인이 보유한 일본판 Switch 자료로 전일담을 추가하세요. |
